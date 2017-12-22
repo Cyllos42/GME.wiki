@@ -1,3 +1,5 @@
+De Discord module is een handige module om instant troepenbewegingen te delen met je alliantiechat in Discord.
+
 ### Opstellen
 
 #### Stap 1: Hook verkrijgen
