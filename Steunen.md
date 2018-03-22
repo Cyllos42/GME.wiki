@@ -9,6 +9,6 @@ Delen wordt ten zeerste geapprecieerd.
 ### Rechtstreekse donatie
 Een tweede manier is doneren via Gridcoin. 
 
-Je kan me wat altcoins sturen op de volgende adressen:  
+Je kan me wat altcoins sturen op het volgende adres:  
 
 Gridcoin: `SGNF5BMt3uADgSzm1sKD4LBBt8cS5Fc42b`  
