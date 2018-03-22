@@ -7,7 +7,7 @@ Hoe meer zielen hoe meer vreugde uiteraard. Misschien hebben je vrienden of alli
 Delen wordt ten zeerste geapprecieerd.
 
 ### Rechtstreekse donatie
-Een tweede manier is doneren via Bitcoins, Gridoins of Monero. 
+Een tweede manier is doneren via Gridcoin. 
 
 Je kan me wat altcoins sturen op de volgende adressen:  
 
