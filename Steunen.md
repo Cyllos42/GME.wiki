@@ -10,6 +10,5 @@ Delen wordt ten zeerste geapprecieerd.
 Een tweede manier is doneren via Bitcoins, Gridoins of Monero. 
 
 Je kan me wat altcoins sturen op de volgende adressen:  
-Bitcoin: `38DjmGJiSn52Hk4h3aQvy1oCEqAq39zUF7`  
+
 Gridcoin: `SGNF5BMt3uADgSzm1sKD4LBBt8cS5Fc42b`  
-Monero: `46D5zappguzc2hgzcj9Kaw2oRBtUxyxpwVtmnBeuJsSLirGcJkUKUwFNjmQG1NHfhPa4ZRiVwow3dE9B6Yc6JyGWKZDMckr`
